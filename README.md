@@ -209,4 +209,4 @@ HealthBot session ended.
 
 ## Link to public GitHub repository
 
-[https://github.com/gopalsomasundaram/healthbot_capstone](https://github.com/gopalsomasundaram/healthbot_capstone)
+[https://github.com/akshatsri47/capstone/blob/main/capstone.ipynb](https://github.com/akshatsri47/capstone/blob/main/capstone.ipynb)
