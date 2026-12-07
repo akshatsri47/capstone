@@ -19,20 +19,6 @@ HealthBot is a health education assistant built with **LangGraph** and **OpenAI*
 
 ---
 
-## Screenshots
-
-<!-- Replace the paths below with your own screenshot files -->
-
-| Normal session: summary with sources | Quiz question and graded answer |
-| --- | --- |
-| ![Summary](screenshots/summary.png) | ![Quiz and grade](screenshots/quiz_grade.png) |
-
-| Tool request and response IDs | Guardrails (unrelated / personal / symptom) |
-| --- | --- |
-| ![Tool IDs](screenshots/tool_ids.png) | ![Guardrails](screenshots/guardrails.png) |
-
----
-
 ## Workflow
 
 HealthBot is a LangGraph state machine made of a main graph and two **subgraphs**.
