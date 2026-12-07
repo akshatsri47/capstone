@@ -90,24 +90,10 @@ flowchart TD
 ```
 .
 ├── capstone.ipynb     # the full application (state, prompts, nodes, subgraphs, main graph)
+├── requirements.txt   # Python dependencies
 ├── config.env         # API keys (you create this; do NOT commit it)
-├── screenshots/       # screenshots used in this README
 └── README.md
 ```
-
-### Notebook layout
-
-| Section | Contents |
-| --- | --- |
-| Install | `pip install` of LangChain, LangGraph, Tavily and pinned `requests` |
-| Imports and config | Loads `config.env`, validates keys, defines `DOMAINS`, the OpenAI model and the Tavily tool |
-| State and schemas | `HealthBotState` plus Pydantic models: `Topic`, `Paragraph`, `Lesson`, `Question`, `Grade` |
-| Prompts | `TOPIC`, `SEARCH`, `SUMMARY`, `QUIZ`, `GRADE` |
-| Helpers | `ask()`, `allowed_url()` and the routing functions |
-| Research subgraph | `request_search`, `execute_search`, `summarize` |
-| Quiz subgraph | `generate_question`, `display_question`, `collect_answer`, `grade_answer` |
-| Main graph | Topic handling, display and routing nodes, compiled as `workflow` |
-| Run | `run_session()` starts the chat |
 
 ---
 
@@ -139,11 +125,13 @@ config.env
 
 ### 2. Install dependencies
 
-The first cell of the notebook installs everything:
+The first cell of the notebook installs everything from `requirements.txt`:
 
 ```
-%pip install -q --upgrade --force-reinstall --no-cache-dir langchain-core langchain-openai langchain-community langgraph tavily-python "requests==2.32.4"
+%pip install -q -r requirements.txt
 ```
+
+If you run it in Google Colab, upload `requirements.txt` and `config.env` to the Colab file panel (or clone the repo) before running the first cell.
 
 ### 3. Run
 
