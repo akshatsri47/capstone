@@ -1,0 +1,10 @@
+langchain-core
+langchain-openai
+langchain-community
+langgraph
+tavily-python
+openai
+pydantic
+python-dotenv
+typing-extensions
+requests==2.32.4
